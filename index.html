@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SplitSmart — Split Bills Effortlessly</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">💚 SplitSmart</div>
+    <div style="display:flex;gap:12px;align-items:center;">
+      <button id="darkBtn" onclick="toggleDark()" style="background:none;border:1px solid #2a2a3e;color:#fff;padding:8px 14px;border-radius:50px;cursor:pointer;font-size:16px;">🌙</button>
+      <button class="btn-primary" onclick="showApp()">Get Started Free</button>
+    </div>
+  </nav>
+
+  <div id="landing">
+
+    <section class="hero">
+      <div class="hero-badge">✨ Free Forever — No Credit Card</div>
+      <h1>Split Bills.<br><span>Not Friendships.</span></h1>
+      <p>The smartest, funniest way to split expenses with friends, family and roommates. No drama. Just math.</p>
+      <div class="hero-btns">
+        <button class="btn-big" onclick="showApp()">Start Splitting for Free →</button>
+        <button class="btn-ghost" onclick="showApp()">See How It Works</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="hero-stat-num">10K+</span><span class="hero-stat-label">Bills Split</span></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><span class="hero-stat-num">50K+</span><span class="hero-stat-label">Friends Happy</span></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><span class="hero-stat-num">100%</span><span class="hero-stat-label">Free</span></div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <div class="feature-icon-wrap">⚡</div>
+        <h3>Real-time Splits</h3>
+        <p>Instantly calculate who owes what with our smart algorithm</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon-wrap">🧮</div>
+        <h3>Smart Settlements</h3>
+        <p>Minimize transactions automatically — fewer payments, less drama</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon-wrap">😂</div>
+        <h3>Group Roasts</h3>
+        <p>Get roasted for being the cheapskate of the group. You know who you are.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon-wrap">📊</div>
+        <h3>Spending Charts</h3>
+        <p>Beautiful pie charts showing exactly who's carrying the group</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon-wrap">📲</div>
+        <h3>WhatsApp Share</h3>
+        <p>Share settlement summary directly on WhatsApp in one tap</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon-wrap">🏆</div>
+        <h3>Leaderboard</h3>
+        <p>See who's the Big Spender and who's the Cheapskate 👀</p>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>Ready to stop fighting over bills?</h2>
+      <p>Join thousands of friend groups using SplitSmart</p>
+      <button class="btn-big" onclick="showApp()">Get Started — It's Free! →</button>
+    </section>
+
+  </div>
+
+  <section class="app hidden" id="app"></section>
+
+  <script src="app.js"></script>
+</body>
+</html>
